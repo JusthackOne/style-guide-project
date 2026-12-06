@@ -1,0 +1,15 @@
+site_name: Стайлгайд University Reports
+site_description: Правила создания и проверки документации University Reports
+theme:
+  name: mkdocs
+  locale: ru
+strict: true
+nav:
+  - Главная: index.md
+  - Структура документов: structure.md
+  - Язык и терминология: language.md
+  - Оформление в Markdown: markdown.md
+  - Проверка документов: review.md
+  - Примеры:
+      - Создание отчёта: examples/create-report.md
+      - Проверка сборки: examples/check-build.md
