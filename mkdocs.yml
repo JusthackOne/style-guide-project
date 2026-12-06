@@ -9,6 +9,7 @@ nav:
   - Структура документов: structure.md
   - Язык и терминология: language.md
   - Оформление в Markdown: markdown.md
+  - Доступность текста: accessibility.md
   - Проверка документов: review.md
   - Примеры:
       - Создание отчёта: examples/create-report.md
